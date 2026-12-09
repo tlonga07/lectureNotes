@@ -1,5 +1,5 @@
 // #Sireum #Logika
-//@Logika: --manual
+
 
 import org.sireum._
 import org.sireum.justification._
@@ -15,7 +15,7 @@ def mult(x: Z, y: Z): Z = {
 
   var total: Z = 0
   var i: Z = 0
-
+/*
   //what goes here?
 
   //prove the invariant(s) is true before the loop begins
@@ -30,7 +30,7 @@ def mult(x: Z, y: Z): Z = {
     //want: total == x*i
     //want: i <= y
   )
-
+*/
   while (i < y) {
     //what goes here?
     Invariant(

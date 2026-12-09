@@ -97,7 +97,7 @@ Suppose "seq" is our sequence
 
 ∀ (0 until seq.size)(k => seq(k) == 0 )
     
-    --> what does this say?
+    --> what does this say? all values in seq are 0 
 
 
 
@@ -106,21 +106,31 @@ Similarly, can use ∃
 
 ∃ (0 until seq.size)(k => seq(k) == 0 )
 
-    --> what does this say?
+    --> what does this say? at least one spot in array = 0 
 
 ///////////////////////////
 
 Writing function contract for function with a sequence:
 
-- Requires?
-- Modifies?
-- Ensures?
+- Requires? need to require whatever is needed to make 
+    sure dont go out of bounds
+
+- Modifies? say if sequence parameter is changed 
+
+- Ensures? describe how sequence has changed @ end of function
+    describe what func is returning
+
+Contract(
+    Requires(...),
+    Modifies(seq),  
+    Ensures(...)            
+)
 
 
+(if sequence is name of a parameter)
+--> In(seq) the value of the sequence at the beginning of the func call
 
-
-
---> In(seq)
+    seq is the value at the end of the func call
 
 
 
